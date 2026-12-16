@@ -5,6 +5,5 @@ https://colab.research.google.com/drive/191640s8Q8CNh07PYzlgNFPAIgJYTgHF-?usp=sh
 https://colab.research.google.com/drive/1ADdGfdcW1e1RMYUnmDegc9ZltlRD_-xA?usp=sharing (lab4)
 второй модуль
 https://colab.research.google.com/drive/1uAQ50k9NJgq4GPkyetN2_H0PaZjo7N9A?usp=sharing (lab5)
-
 https://colab.research.google.com/drive/1did86zH0hkC72sGNNYNY_5gPMm1vNc9R?usp=sharing (lab7)
 https://colab.research.google.com/drive/1eg4o-hZktyrwRoec3QujmSvcwySFwyWX?usp=sharing (lab8)
